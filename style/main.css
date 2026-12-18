@@ -1,6 +1,61 @@
 body {
+    margin: 0;
+    min-height: 100vh;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
+}
+
+a {
+    background-color: transparent;
+    position: fixed;
+}
+
+.room-1 {
+  /* background-color: ; */
+  color: white;
+  font-size: 18px;
+  padding: 12px 26px;
+  border: 2px solid white;
+  border-radius: 25px;
+  cursor: pointer;
+}
+button:hover{
+    visibility:visible;
+}
+
+button {
+    position: fixed;
+    left: calc(50% - 24px);
+    top: 75%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    background-color: rgba(0, 0, 0, 0.5);
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+button::after {
+  content: "";
+  width: 12px;
+  height: 12px;
+  border-right: 3px solid #ffffff;
+  border-bottom: 3px solid #ffffff;
+  transform: rotate(45deg);
+  margin-top: -4px;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+  transform: translateY(2px);
+}
+
+button:active {
+  transform: translateY(4px);
 }
