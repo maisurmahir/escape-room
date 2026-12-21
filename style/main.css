@@ -15,7 +15,7 @@ a {
 button {
   position: fixed;
   left: calc(50% - 24px);
-  bottom: 10%;
+  top: 75%;
   display: inline-flex;
   align-items: center;
   justify-content: center;
