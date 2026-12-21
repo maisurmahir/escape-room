@@ -1,33 +1,49 @@
 body {
-    margin:0;
-    height:100vh;
-    background-size: contain;
-    display: block;
-    background-position: center;
-    
+  margin: 0;
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
 }
-.invisible:{
-  display:inline-block;
-  width: 2000px;
-  height: 600px;
-  background: transparent;
-  border: 2px solid transparent;
-  border-radius: 8px;
-  color:transparent;
+
+a {
+  background-color: transparent;
+  position: fixed;
+}
+
+button {
+  position: fixed;
+  left: calc(50% - 24px);
+  top: 75%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  background-color: rgba(0, 0, 0, 0.5);
+  border: none;
+  border-radius: 50%;
   cursor: pointer;
-  box-shadow: 0 0 0 rgba(0, 229, 255, 0);
-  transition: 
-  box-shadow 0.25s ease,
-  border-color 0.25 ease,
-  background-color 0.25 ease,
-  color 0.25 ease;
+  transition: background-color 0.2s ease, transform 0.2s ease;
 }
-.invisible:hover{
-  border-color: rgba(0, 229, 255, 0.95);
-  background: rgba(0, 229, 255, 0.12);
-  color:#ffffff;
-  box-shadow: 
-  0 0 12px rgba(0, 229, 255, 0.8),
-  0 0 28px rgba(0, 229, 255, 0.45),
-  inset 0 0 12px rgba(0, 229, 255, 0.35);
+
+button::after {
+  content: "";
+  width: 12px;
+  height: 12px;
+  border-right: 3px solid #ffffff;
+  border-bottom: 3px solid #ffffff;
+  transform: rotate(45deg);
+  margin-top: -4px;
+}
+
+button:hover {
+  visibility: visible;
+  background-color: #1d4ed8;
+  transform: translateY(2px);
+}
+
+button:active {
+  transform: translateY(4px);
 }

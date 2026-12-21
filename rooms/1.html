@@ -9,22 +9,32 @@
         body {
             background-image: url("/images/1.jpg");
             background-repeat: no-repeat;
-            background-color: black;
+            background-color:black;
         }
-        button{
-        visibility: hidden;
-}
+        img{
+            top:50%;
+            left:64%;
+            transform: translate(-50%, -36%);
+            position: absolute;
+        }
+        .glow{
+            transition:filter 0.3s ease, transform 0.3s ease;
+            cursor: pointer;
+            opacity:0;
+        }
+        .glow:hover {
+            filter: drop-shadow(0 0 15px gold);           
+            visibility:visible;
+            opacity:0;
+        }
     </style>
 </head>
 <body>
-        <a class="room-b invisible" href="2.html">
-      <button>
-           /Click me!
-
-
-           /
-      </button>
-    </a>
+        <a href="2.html">
+            <button>
+        <img class="glow" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_MTWpMyqgTIty5_qdlUIAWtss4sJpNRWVOL9tacEK0Q&s=10" width="135">
+    </button>
+</a>
     
 </body>
 </html>

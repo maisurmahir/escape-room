@@ -6,24 +6,25 @@
     <link rel="stylesheet" type="text/css" href="style.css">
     <title>Document</title>
     <style>
-        body {
-            background-image: url("/images/1.jpg");
-            background-repeat: no-repeat;
-    background-color: black;
+        img{
+            top:60%;
+            left:50%;
+            transform: translate(-40%, -50%);
+            position: absolute;
         }
-        button{
-  visibility: hidden;
-}
+        .glow{
+            transition:filter 0.3s ease, transform 0.3s ease;
+            cursor: pointer;
+        }
+        .glow:hover {
+            filter: drop-shadow(0 0 15px gold);
+            transform: scale(1.05);
+        }
     </style>
 </head>
 <body>
-        <a class="room-b invisible" href="3.html">
-      <button>
-           /Click me!
-
-
-           /
-      </button>
+        <a class="invisible" href="3.html">
+            <img class="glow" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9aHCEqJQmdCMLuBz8FmnRSZAtD9D0MKXcFstp2NHVCg&s=10" width="100">
     </a>
     
 </body>
