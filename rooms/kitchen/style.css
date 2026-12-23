@@ -4,9 +4,16 @@ body {
     background-color:black;
 }
 
-a {
+#basement {
     width: 25vh;
     height: 45vh;
     left: calc(50% - 40vh);
     top: 27.5vh;
+}
+
+#clue {
+    width: 15vh;
+    height: 22.5vh;
+    left: calc(50% - 58.5vh);
+    top: 20vh;
 }

@@ -5,9 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" type="text/css" href="../../style/main.css">
     <link rel="stylesheet" type="text/css" href="style.css">
-    <title>Document</title>
+    <title>Living Room</title>
 </head>
 <body>
-    <button class="back" onclick="window.location.href='../entry'"></button>
+    <a href="../../dead-end/bathroom" id="bathroom">
+        <p>Go to the bathroom</p>
+    </a>
+    <a href="../../clues/1" id="note">
+        <p>Read what the note says</p>
+    </a>
+
+    <button class="back" onclick="window.location.href='../main'"></button>
+    <div id="scroll">
+        <iframe src="../../guide">
+        </iframe>
+    </div>
 </body>
 </html>

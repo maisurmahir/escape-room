@@ -1,0 +1,9 @@
+body {
+    font-family: "Caveat", cursive;
+    background-color: transparent;
+}
+
+th {
+    width: 125px;
+    text-align: left;
+}

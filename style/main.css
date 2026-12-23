@@ -87,3 +87,34 @@ button:hover {
 button:active {
   transform: translate(-50%, 4px);
 }
+
+/* the note */
+
+iframe {
+  height: 300px;
+  width: 225px;
+  border-width: 0;
+
+}
+
+#scroll {
+  filter: sepia(0.25);
+  background-image: url("../images/scroll.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+
+  width: max-content;
+  padding: 75px;
+
+  position: fixed;
+  left: 5vh;
+  bottom: -375px;
+
+  transition: transform 0.25s ease;
+  cursor: pointer;
+}
+
+#scroll:hover {
+  transform: translateY(-275px);
+}

@@ -8,9 +8,17 @@
     <title>Kitchen</title>
 </head>
 <body>
-    <a href="../../dead-end/basement">
+    <a href="../../dead-end/basement" id="basement">
         <p>Go to the basement!</p>
     </a>
-    <button onclick="window.location.href='../entry'"></button>
+    <a href="../../clues/3" id="clue">
+        <p>Check what the note says</p>
+    </a>
+
+    <button onclick="window.location.href='../main'"></button>
+    <div id="scroll">
+        <iframe src="../../guide">
+        </iframe>
+    </div>
 </body>
 </html>

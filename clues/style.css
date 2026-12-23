@@ -1,0 +1,18 @@
+body {
+    font-size: 50px;
+    text-align: center;
+    font-weight: bold;
+
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+}
+
+main {
+    width: 400px;
+    height: 400px;
+    padding: 75px;
+    background-size: 100% 100%;
+    background-image: url("../images/note.png");
+    background-repeat: no-repeat;
+}

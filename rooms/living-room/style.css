@@ -1,5 +1,19 @@
-        body {
-            background-image: url("/images/living.png");
-            background-repeat: no-repeat;
-            background-color:black;
-        }
+body {
+    background-image: url("/images/living-room.png");
+    background-repeat: no-repeat;
+    background-color:black;
+}
+
+#bathroom {
+    left: calc(50% - 50vh);
+    top: 32.5vh;
+    width: 15vh;
+    height: 35vh;
+}
+
+#note {
+    left: calc(50% + 25vh);
+    top: 36.5vh;
+    width: 15vh;
+    height: 15vh;
+}

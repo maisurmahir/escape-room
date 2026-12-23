@@ -1,24 +1,22 @@
 body {
-    background-image: url("../../images/1.png");
-    background-repeat: no-repeat;
-    background-color:black;
+    background-image: url("../../images/main.png");
 }
 
-a.living-room {
+#living-room {
     width: 25vh; 
     height: 48vh;
     left: calc(50% - 88vh);
     top: 30vh;
 }
 
-a.bedroom {
+#bedroom {
     width: 30vh; 
     height: 48vh;
     left: calc(50% - 15vh);
     top: 7.5vh;
 }
 
-a.kitchen {
+#kitchen {
     width: 50vh; 
     height: 75vh;
     left: calc(50% + 25vh);

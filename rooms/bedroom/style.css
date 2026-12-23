@@ -1,5 +1,10 @@
-        body {
-            background-image: url("/images/bedroom.png");
-            background-repeat: no-repeat;
-            background-color:black;
-        }
+body {
+    background-image: url("/images/bedroom.png");
+}
+
+a {
+    width: 85vh;
+    height: 50vh;
+    left: calc(50% - 10vh);
+    top: 35vh;
+}
