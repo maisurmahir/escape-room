@@ -6,6 +6,7 @@ p{
         body{
             background:url("");
             background-size:cover;
+            background-color: cadetblue;
         }
         button{
             padding:10px 20px;

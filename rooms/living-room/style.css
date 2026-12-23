@@ -1,7 +1,5 @@
 body {
-    background-image: url("/images/living-room.png");
-    background-repeat: no-repeat;
-    background-color:black;
+    background-image: url("../../images/living-room.png");
 }
 
 #bathroom {
