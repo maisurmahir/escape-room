@@ -1,23 +1,28 @@
-p{
-            color:goldenrod;
-            font-size:30px;
-            text-align:center
-        }
-        body{
-            background:url("");
-            background-size:cover;
-            background-color: cadetblue;
-        }
-        button{
-            padding:10px 20px;
-            border-radius: 25%;
-            border-color: green;
-            border-width: 5px;
-            color:azure;
-            background-color:red;
-            position: absolute;
-            top: 50%; 
-            left: 50%; 
-            transform: translate(-50%, -50%);
-            font-weight: bolder;
-        }
+body{
+    font-weight: 300 !important;
+    font-family: "Ranchers", sans-serif;
+    background-image: url("../images/win.png");
+    background-color: cadetblue;
+}
+
+h1 {
+    width: 100%;
+    font-size: 48px;
+    color:goldenrod;
+    text-align: center;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+a {
+    padding: 10px 20px;
+    border-radius: 10px;
+    color: white;
+    background-color:red;
+    position: absolute;
+    top: 50%; 
+    left: 50%; 
+    font-size: 64px;
+    transform: translate(-50%, -50%);
+    text-decoration: none;
+    box-shadow: 0px 4px 12px 0px rgba(0, 0, 0, 0.15);
+}

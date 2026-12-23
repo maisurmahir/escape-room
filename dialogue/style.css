@@ -24,11 +24,11 @@ a {
     animation-delay: 5s;
 
     font-size: 18px;
-    color: red !important;
+    color: red;
     text-decoration: none;
 }
 
-a.happy {
+#happy {
     color: lightblue;
 }
 
