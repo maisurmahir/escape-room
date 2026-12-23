@@ -36,12 +36,7 @@ a:hover > div {
     transform: translateY(0);
 }
 
-a > img {
-    position: relative;
-    left: 50%;
-    transform: translateX(-50%); 
-    top: 0;
-
-    width: 500px;
-    height: 500px;
+img {
+    width: 50vh;
+    height: 50vh;
 }
