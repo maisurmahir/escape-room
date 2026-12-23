@@ -1,0 +1,12 @@
+body {
+    background-image: url("/images/kitchen.png");
+    background-repeat: no-repeat;
+    background-color:black;
+}
+
+a {
+    width: 25vh;
+    height: 45vh;
+    left: calc(50% - 40vh);
+    top: 27.5vh;
+}

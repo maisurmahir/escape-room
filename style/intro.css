@@ -1,0 +1,11 @@
+body {
+  background-image:url("../images/intro.jpg");
+}
+
+a {
+  top: 22.5vh;
+  left: calc(50% - 7.5vh);
+  width: 25vh;
+  height: 40vh;
+  position: absolute;
+}

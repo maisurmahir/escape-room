@@ -1,0 +1,47 @@
+a {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    width: 50vh;
+    height: 50vh;
+    align-items: center;
+    justify-content: center;
+}
+
+a > div {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    transform: translateY(100vh);
+    transition: transform 0.3s ease-in-out;
+    pointer-events: none;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+    box-shadow: 0px 0px 100px 0px black
+}
+
+a > div::after {
+    margin-top: 25px;
+    content: "This is a dead end. Go back.";
+    color: white;
+}
+
+a:hover > div {
+    transform: translateY(0);
+}
+
+a > img {
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%); 
+    top: 0;
+
+    width: 500px;
+    height: 500px;
+}

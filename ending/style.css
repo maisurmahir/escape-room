@@ -1,12 +1,4 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" type="text/css" href="style.css">
-    <title>Document</title>
-    <style>
-        p{
+p{
             color:goldenrod;
             font-size:30px;
             text-align:center
@@ -28,10 +20,3 @@
             transform: translate(-50%, -50%);
             font-weight: bolder;
         }
-    </style>
-</head>
-<body>
-    <p>Good Morning! You were able to escape your nightmare. Remember to not eat too much candy before going to bed. Congrats for escaping!</p>
-    <a class="again" href="index.html"><button>Play Again!</button></a>
-</body>
-</html>
